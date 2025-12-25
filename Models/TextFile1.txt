@@ -1,0 +1,55 @@
+﻿Bảng Book (Sách):
+
+
+BookId (PK): Khóa chính của sách.
+Title: Tiêu đề của sách.
+Author: Tác giả của sách.
+ISBN: Mã số quốc tế của sách.
+PublishedYear: Năm xuất bản của sách.
+Và các trường khác tùy thuộc vào yêu cầu cụ thể.
+
+--------------------------------------
+Bảng Category (Thể loại sách):
+
+CategoryId (PK): Khóa chính của thể loại sách.
+CategoryName: Tên của thể loại sách.
+
+-----------------------------------
+Bảng Customer (Khách hàng):
+
+CustomerId (PK): Khóa chính của khách hàng.
+FirstName: Tên của khách hàng.
+LastName: Họ của khách hàng.
+Email: Địa chỉ email của khách hàng.
+Phone: Số điện thoại của khách hàng.
+Và các trường thông tin khác.
+
+-------------------------------------
+Bảng Loan (Phiếu mượn sách):
+
+LoanId (PK): Khóa chính của phiếu mượn sách.
+CustomerId (FK): Khóa ngoại tham chiếu đến bảng Customer để biểu thị người mượn.
+BookId (FK): Khóa ngoại tham chiếu đến bảng Book để biểu thị sách đã mượn.
+LoanDate: Ngày mượn sách.
+ReturnDate: Ngày dự kiến trả sách.
+Và các trường khác như trạng thái mượn trả.
+
+
+------------------------------------
+Bảng LibraryBranch (Chi nhánh thư viện):
+
+BranchId (PK): Khóa chính của chi nhánh thư viện.
+BranchName: Tên của chi nhánh thư viện.
+Address: Địa chỉ của chi nhánh thư viện.
+Phone: Số điện thoại của chi nhánh thư viện.
+Và các trường thông tin khác.
+
+
+-----------------------------------
+Bảng Reservation (Phiếu đặt sách):
+
+ReservationId (PK): Khóa chính của phiếu đặt sách.
+CustomerId (FK): Khóa ngoại tham chiếu đến bảng Customer để biểu thị người đặt.
+BookId (FK): Khóa ngoại tham chiếu đến bảng Book để biểu thị sách được đặt.
+ReservationDate: Ngày đặt sách.
+PickupDate: Ngày dự kiến lấy sách.
